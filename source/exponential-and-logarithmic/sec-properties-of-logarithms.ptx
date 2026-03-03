@@ -17,6 +17,7 @@
     </subsection>
 
     <exercises xml:id="prep-log-properties">
+        <title>Preparation Exercises</title>
         <exercise>
             <introduction>
                 <p>
@@ -122,6 +123,7 @@
     </exercises>
 
     <exercises xml:id="practice-log-properties">
+        <title>Practice Exercises</title>
         <exercise>
             <statement>
                 <p>
@@ -209,6 +211,7 @@
 </subsection>
 
 <exercises xml:id="exit-log-properties">
+    <title>Exit Exercises</title>
     <exercise>
         <task>
             <statement>
@@ -227,7 +230,7 @@
                     Only one of these is true. Which one and why?
                     <ol>
                         <li><m>\dfrac{\log_3(27)}{\log_3(9)} = \log_3(27-9)</m></li>
-                        <li><m>\log_3(27) - \log_3(9) = \log_2(\frac{27}{9})</m></li>
+                        <li><m>\log_3(27) - \log_3(9) = \log_3(\frac{27}{9})</m></li>
                     </ol>
                 </p>
             </statement>
